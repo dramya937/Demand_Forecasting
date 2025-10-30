@@ -1,0 +1,7 @@
+data_path: data/
+output_path: outputs/
+model_path: outputs/rf_demand_model
+features:
+  - price
+  - inventory_level
+target: sales_quantity
